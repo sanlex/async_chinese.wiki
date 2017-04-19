@@ -109,5 +109,5 @@ async.forEachOf(obj, function (value, key, callback) {
 
 别名: forEachSeries
 
-[上一篇 集合 collections](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88-collections)
+[上一篇 集合 collections](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88-collections)<br/>
 [下一篇 集合 every]()
