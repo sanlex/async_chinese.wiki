@@ -16,7 +16,7 @@ coll | Array/Iterable/Object | 可以迭代的 __集合__
 iteratee | AsyncFunction | 每个参数将会被使用的函数,将使用(item,callback)方式调用
 callback(err)| function<optional> | 说有的 iteratee 被调用之后的回调
 
-```JavaScript
+```javascript
 //案例
 async.concat(['dir1','dir2','dir3'], fs.readdir, function(err, files){
     //files 为dir1 dir2 dir3 三个文件夹下,文件名组成的数组
@@ -43,7 +43,7 @@ iteratee | AsyncFunction | 用于测试coll中的每一项,返回值为`boolean`
 callback | function<optional> | 任何一项检测为`true`时调用,并返回符合的第一个元素.当没有符合条件的元素时,返回`undefined`,使用(err,result)调用
 
 实例:
-```JavaScript
+```javascript
 async.detect(['file1','file2','file3'], function(filePath, callback) {
     fs.access(filePath, function(err) {
         callback(null, !err)

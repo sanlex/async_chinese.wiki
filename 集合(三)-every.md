@@ -14,7 +14,7 @@ iteration | AsyncFunction | 对每个参数使用(item,callback)的形势调用,
 callbac | function<optional> | 	所有iteratee功能完成后调用的回调函数 。结果将是true或false 取决于异步测试的值。用（err，result）调用。
 
 案例:
-```JavaScript
+```javascript
 async.every(['file1','file2','file3'], function(filePath, callback) {
     fs.access(filePath, function(err) {
         callback(null, !err)
@@ -25,3 +25,12 @@ async.every(['file1','file2','file3'], function(filePath, callback) {
 ```
 
 ### everyLimit
+    everyLimit(coll, limit, iteratee, callback)
+
+和 every 一样，通过limit限制并行的最大数
+
+### everySeries
+    everySeries （coll，iteratee，callback）
+
+和 every 一样，所有的元素按顺序执行
+
