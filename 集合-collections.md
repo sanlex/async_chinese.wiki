@@ -70,6 +70,6 @@ limit | number | 一次异步操作的最大数量
 
     detectSeries(coll,iteratee,callback)
 <div>
-<a style="width:100px;float:left;" href="https://github.com/sanlex/async_chinese/wiki/%E9%A6%96%E9%A1%B5">上一篇</a>
-<a style="width:100px;float:right;" href="https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%BA%8C)-each">下一篇</a>
+<a style="display:inline-block;width:100px;float:left;" href="https://github.com/sanlex/async_chinese/wiki/%E9%A6%96%E9%A1%B5">上一篇</a>
+<a style="display:inline-block;width:100px;float:right;" href="https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%BA%8C)-each">下一篇</a>
 </div>
