@@ -69,3 +69,5 @@ limit | number | 一次异步操作的最大数量
 和detect一样,同一时间只运行一个(串行)
 
     detectSeries(coll,iteratee,callback)
+
+[下一篇](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%BA%8C)-each)
