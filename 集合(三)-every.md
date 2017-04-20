@@ -34,5 +34,5 @@ async.every(['file1','file2','file3'], function(filePath, callback) {
 
 和 every 一样，所有的元素按顺序执行
 
-[上一篇 集合(二) each]()<br/>
-[下一篇 集合(四) filter]()
+[上一篇 集合(二) each](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%BA%8C)-each)<br/>
+[下一篇 集合(四) filter](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E5%9B%9B)-filter)
