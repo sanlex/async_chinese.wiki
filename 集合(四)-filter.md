@@ -31,3 +31,6 @@ async.filter(['file1','file2','file3'], function(filePath, callback) {
     filterSeries (coll，iteratee，callback)
 
 和 filter 一样，所有的元素按顺序执行
+
+[上一篇 集合(三) every](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%B8%89)-every)<br/>
+[下一篇 集合(五) groupBy](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%BA%94)-groupBy)
