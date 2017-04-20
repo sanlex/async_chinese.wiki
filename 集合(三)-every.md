@@ -34,3 +34,5 @@ async.every(['file1','file2','file3'], function(filePath, callback) {
 
 和 every 一样，所有的元素按顺序执行
 
+[上一篇 集合(二) each]()<br/>
+[下一篇 集合(四) filter]()
