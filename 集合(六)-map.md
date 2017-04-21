@@ -31,3 +31,5 @@ async.map(['file1','file2','file3'], fs.stat, function(err, results) {
 
 和`map`一样，按顺序执行
 
+[上一篇 集合(五) groupBy](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%BA%94)-groupBy)<br/>
+[下一篇 集合(七) mapValues](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E4%B8%83)-mapValues)
