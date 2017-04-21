@@ -41,4 +41,4 @@ async.groupBy(['userId1', 'userId2', 'userId3'], function(userId, callback) {
 所得结果由执行所得结果自然排列
 
 [上一篇 集合(四) filter](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E5%9B%9B)-filter)<br/>
-[下一篇 集合(六) map]()
+[下一篇 集合(六) map](https://github.com/sanlex/async_chinese/wiki/%E9%9B%86%E5%90%88(%E5%85%AD)-map)
